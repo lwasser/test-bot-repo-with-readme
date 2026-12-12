@@ -15,7 +15,8 @@
       "contributions": [
         "review",
         "doc",
-        "bug"
+        "bug",
+        "code"
       ]
     }
   ],
