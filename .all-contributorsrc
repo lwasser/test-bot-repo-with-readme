@@ -14,7 +14,9 @@
       "profile": "http://www.leahwasser.com",
       "contributions": [
         "test",
-        "review"
+        "review",
+        "code",
+        "doc"
       ]
     }
   ],
