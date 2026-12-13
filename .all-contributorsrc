@@ -15,7 +15,9 @@
       "contributions": [
         "test",
         "code",
-        "review"
+        "review",
+        "design",
+        "business"
       ]
     }
   ],
