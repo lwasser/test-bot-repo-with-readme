@@ -11,7 +11,13 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/e
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore-start -->
 <!-- markdownlint-disable -->
-
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/chayadecacao"><img src="https://avatars.githubusercontent.com/u/55465126?v=4&size=100" width="100px" height="100px" alt="juno"/><br /><sub><b>juno</b></sub></a><br /><a href="https://github.com/lwasser/test-bot-repo-with-readme/commits?author=chayadecacao" title="Code">💻</a> <a href="https://github.com/lwasser/test-bot-repo-with-readme/pulls?q=is%3Apr+reviewed-by%3Achayadecacao" title="Reviewed Pull Requests">👀</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <!-- markdownlint-restore -->
 <!-- prettier-ignore-end -->
