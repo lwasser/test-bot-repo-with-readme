@@ -15,6 +15,16 @@
       "contributions": [
         "audio"
       ]
+    },
+    {
+      "login": "chayadecacao",
+      "name": "juno",
+      "avatar_url": "https://avatars.githubusercontent.com/u/55465126?v=4",
+      "profile": "https://github.com/chayadecacao",
+      "contributions": [
+        "audio",
+        "code"
+      ]
     }
   ],
   "contributorsPerLine": 7,
