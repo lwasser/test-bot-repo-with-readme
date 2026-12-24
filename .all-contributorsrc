@@ -7,6 +7,26 @@
   "commitType": "docs",
   "commitConvention": "angular",
   "contributors": [
+    {
+      "login": "lwasser",
+      "name": "Leah Wasser",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7649194?v=4",
+      "profile": "http://www.leahwasser.com",
+      "contributions": [
+        "business",
+        "content"
+      ]
+    },
+    {
+      "login": "chayadecacao",
+      "name": "juno",
+      "avatar_url": "https://avatars.githubusercontent.com/u/55465126?v=4",
+      "profile": "https://github.com/chayadecacao",
+      "contributions": [
+        "business",
+        "content"
+      ]
+    }
   ],
   "contributorsPerLine": 7,
   "skipCi": true,
