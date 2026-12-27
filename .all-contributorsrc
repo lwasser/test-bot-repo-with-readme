@@ -15,7 +15,10 @@
       "contributions": [
         "projectManagement",
         "userTesting",
-        "doc"
+        "doc",
+        "code",
+        "design",
+        "audio"
       ]
     },
     {
