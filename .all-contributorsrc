@@ -17,7 +17,8 @@
         "doc",
         "review",
         "audio",
-        "projectManagement"
+        "projectManagement",
+        "test"
       ]
     }
   ],
